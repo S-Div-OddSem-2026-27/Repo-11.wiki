@@ -1,28 +1,3 @@
-<style>
-#tz-wtoutz .tableizer-table {
-  border-collapse: collapse;
-  width: auto;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  color: #3f3f46;
-  font-size: 12px;
-}
-#tz-wtoutz .tableizer-table th {
-  padding: 12px 22px;
-  text-align: left;
-  font-weight: 600;
-  font-size: 12px;
-  background-color: transparent;
-  color: #18181b;
-  border-bottom: 2px solid #18181b;
-}
-#tz-wtoutz .tableizer-table td {
-  padding: 12px 22px;
-  text-align: left;
-  color: #3f3f46;
-  border-bottom: 1px solid #e8e8e8;
-}
-#tz-wtoutz .tableizer-table .tz-right { text-align: right; }
-</style>
 <div id="tz-wtoutz" class="tableizer-root">
 <table class="tableizer-table">
   <thead>
