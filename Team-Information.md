@@ -1,4 +1,4 @@
-                 Team Information
+
 <table id="main-table" class="table text-left table-striped table-bordered">
     <tbody>
         <tr class="active">
