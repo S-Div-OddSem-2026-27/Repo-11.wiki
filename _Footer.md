@@ -1,1 +1,1 @@
-<img width="1536" height="2752" alt="Engineering Exploration Poster" src="https://github.com/user-attachments/assets/776ea830-bc37-42b8-80b6-b0e94561ce84" />
+.
